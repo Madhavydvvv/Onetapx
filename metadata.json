@@ -1,0 +1,6 @@
+{
+  "name": "OneTapX",
+  "description": "Premium Business Growth & Local SEO Technology Platform. Helping businesses grow, one tap at a time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
